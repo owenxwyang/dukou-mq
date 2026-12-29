@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>演示指引 · 渡口 MQ</title>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/icon.svg">
+</head>
+<body>
+<main class="guide">
+<article class="card">
+<a href="/" class="link">← 返回集群概览</a>
+<h1>一次订单，两套进度</h1>
+<p>本页使用当前本地集群。操作会真实写盘，停机后仍保留。想从空数据开始，可在解压目录执行 <code>sh start.sh --fresh</code>，打开它输出的新地址。</p>
+<h2>第一站 · 确认三副本</h2>
+<p>在概览看主节点、任期和提交位置。节点详情分别取自各个进程，短暂的复制差距很正常。绿色的多数派确认表示这次业务查询经过主节点和至少一个从节点确认。</p>
+<h2>第二站 · 在消息工作台收发</h2>
+<ol>
+<li>用「创建主题」建 <code>orders</code>，分区数 3。点击「填入示例」和「发送到主题」。记下消息号与分区位置。</li>
+<li>选择 <code>shipping</code> 组，拉取一条并在倒计时内确认成功。切换到 <code>audit</code> 组再拉取，同一条消息仍可独立确认。</li>
+<li>在空闲组上试一次「延迟 3 秒」。立即拉取时还不可见，到期后再拉。切换组或退出可能改变成员分配，旧代投递号会失效。</li>
+<li>发送新消息，在同一组连续三次领取并「标记失败」。前两次分别等 0.5 秒和 1 秒。第三次进入死信。在「组内进度」重投，只有该组会收到带新消息号的副本。</li>
+</ol>
+<h2>第三站 · 回看日志和故障</h2>
+<p>事件记录按新到旧排列，可按主题和动作筛选。想看切主，在解压目录执行 <code>sh demo.sh</code>。它自动创建另一个实例、关闭主节点、恢复并比较前缀，完成后停机。管理台不提供停机或网络操作。</p>
+<a class="primary" href="/#work">打开消息工作台 →</a>
+</article>
+</main>
+</body>
+</html>

@@ -1,0 +1,3289 @@
+[
+  {
+    "index": 1,
+    "term": 1,
+    "time": 1798286374076,
+    "cmd": {
+      "op": "noop"
+    }
+  },
+  {
+    "index": 2,
+    "term": 1,
+    "time": 1798286374190,
+    "cmd": {
+      "op": "create",
+      "partitions": 4,
+      "requestId": "ec3af2500934c005fc111c51",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 3,
+    "term": 1,
+    "time": 1798286374200,
+    "cmd": {
+      "body": "订单 936279-001-drop",
+      "businessId": "936279-001-drop",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-001-drop",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 4,
+    "term": 1,
+    "time": 1798286374294,
+    "cmd": {
+      "body": "订单 936279-001-drop",
+      "businessId": "936279-001-drop",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-001-drop",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 5,
+    "term": 1,
+    "time": 1798286374300,
+    "cmd": {
+      "body": "不同内容",
+      "businessId": "936279-001-drop",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-001-drop",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 6,
+    "term": 1,
+    "time": 1798286374312,
+    "cmd": {
+      "body": "订单 936279-002-lag",
+      "businessId": "936279-002-lag",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-002-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 7,
+    "term": 1,
+    "time": 1798286374317,
+    "cmd": {
+      "body": "订单 936279-003-lag",
+      "businessId": "936279-003-lag",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-003-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 8,
+    "term": 1,
+    "time": 1798286374322,
+    "cmd": {
+      "body": "订单 936279-004-lag",
+      "businessId": "936279-004-lag",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-004-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 9,
+    "term": 1,
+    "time": 1798286374327,
+    "cmd": {
+      "body": "订单 936279-005-lag",
+      "businessId": "936279-005-lag",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-005-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 10,
+    "term": 1,
+    "time": 1798286374332,
+    "cmd": {
+      "body": "订单 936279-006-lag",
+      "businessId": "936279-006-lag",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-006-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 11,
+    "term": 1,
+    "time": 1798286374339,
+    "cmd": {
+      "body": "订单 936279-007-lag",
+      "businessId": "936279-007-lag",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-007-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 12,
+    "term": 1,
+    "time": 1798286374344,
+    "cmd": {
+      "body": "订单 936279-008-lag",
+      "businessId": "936279-008-lag",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-008-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 13,
+    "term": 1,
+    "time": 1798286374350,
+    "cmd": {
+      "body": "订单 936279-009-lag",
+      "businessId": "936279-009-lag",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-009-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 14,
+    "term": 1,
+    "time": 1798286374355,
+    "cmd": {
+      "body": "订单 936279-010-lag",
+      "businessId": "936279-010-lag",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-010-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 15,
+    "term": 1,
+    "time": 1798286374360,
+    "cmd": {
+      "body": "订单 936279-011-lag",
+      "businessId": "936279-011-lag",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-011-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 16,
+    "term": 1,
+    "time": 1798286374370,
+    "cmd": {
+      "body": "订单 936279-012-lag",
+      "businessId": "936279-012-lag",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-012-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 17,
+    "term": 1,
+    "time": 1798286374375,
+    "cmd": {
+      "body": "订单 936279-013-lag",
+      "businessId": "936279-013-lag",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-013-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 18,
+    "term": 1,
+    "time": 1798286374381,
+    "cmd": {
+      "body": "订单 936279-014-lag",
+      "businessId": "936279-014-lag",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-014-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 19,
+    "term": 1,
+    "time": 1798286374386,
+    "cmd": {
+      "body": "订单 936279-015-lag",
+      "businessId": "936279-015-lag",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-015-lag",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 20,
+    "term": 1,
+    "time": 1798286374518,
+    "cmd": {
+      "group": "shipping",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "fd22030c5676d1965aa323f0",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 21,
+    "term": 1,
+    "time": 1798286374524,
+    "cmd": {
+      "delivery": "d20-11",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "7b989f0d9214cd4a64a45955",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 22,
+    "term": 1,
+    "time": 1798286374530,
+    "cmd": {
+      "delivery": "d20-10",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "52af3ce789734d7119a6bc79",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 23,
+    "term": 1,
+    "time": 1798286374536,
+    "cmd": {
+      "delivery": "d20-9",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "de1a848d674be9f8cc1f3fee",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 24,
+    "term": 1,
+    "time": 1798286374542,
+    "cmd": {
+      "delivery": "d20-8",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "cbd1dc880b13fd22f006de9c",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 25,
+    "term": 1,
+    "time": 1798286374547,
+    "cmd": {
+      "delivery": "d20-7",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "872b3b1e22490d342d016975",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 26,
+    "term": 1,
+    "time": 1798286374555,
+    "cmd": {
+      "delivery": "d20-6",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "dfe447c04d31fdb6ee63bd42",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 27,
+    "term": 1,
+    "time": 1798286374563,
+    "cmd": {
+      "delivery": "d20-5",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "6dc97ea024297e16f3a478da",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 28,
+    "term": 1,
+    "time": 1798286374580,
+    "cmd": {
+      "delivery": "d20-4",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "24799a04ddab8db43f6345c8",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 29,
+    "term": 1,
+    "time": 1798286374585,
+    "cmd": {
+      "delivery": "d20-3",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "d4328cd894e6a1f97a59ca3a",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 30,
+    "term": 1,
+    "time": 1798286374590,
+    "cmd": {
+      "delivery": "d20-2",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "fc44a14527f46c1b051c089b",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 31,
+    "term": 1,
+    "time": 1798286374595,
+    "cmd": {
+      "delivery": "d20-1",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "0b09f94147e2fefb5b6cb31b",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 32,
+    "term": 1,
+    "time": 1798286374599,
+    "cmd": {
+      "delivery": "d20-0",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "d1167f2f77f24ef13eb715e4",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 33,
+    "term": 1,
+    "time": 1798286374604,
+    "cmd": {
+      "group": "shipping",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "a76ce322b2ff0674c16c8a96",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 34,
+    "term": 1,
+    "time": 1798286374609,
+    "cmd": {
+      "delivery": "d33-2",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "bcc28b13e9a083108d1cff79",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 35,
+    "term": 1,
+    "time": 1798286374613,
+    "cmd": {
+      "delivery": "d33-1",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "47ff3b9a140f5b647b202d7c",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 36,
+    "term": 1,
+    "time": 1798286374618,
+    "cmd": {
+      "delivery": "d33-0",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "1821f1f36f11f0a7e64d73ec",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 37,
+    "term": 1,
+    "time": 1798286374623,
+    "cmd": {
+      "group": "shipping",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "04081c81aac0b3ba2dc5cc6c",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 38,
+    "term": 1,
+    "time": 1798286374630,
+    "cmd": {
+      "body": "订单 936279-016-stream",
+      "businessId": "936279-016-stream",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-016-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 39,
+    "term": 1,
+    "time": 1798286374657,
+    "cmd": {
+      "body": "订单 936279-017-stream",
+      "businessId": "936279-017-stream",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-017-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 40,
+    "term": 1,
+    "time": 1798286374685,
+    "cmd": {
+      "body": "订单 936279-018-stream",
+      "businessId": "936279-018-stream",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-018-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 41,
+    "term": 1,
+    "time": 1798286374710,
+    "cmd": {
+      "body": "订单 936279-019-stream",
+      "businessId": "936279-019-stream",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-019-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 42,
+    "term": 2,
+    "time": 1798286375595,
+    "cmd": {
+      "op": "noop"
+    }
+  },
+  {
+    "index": 43,
+    "term": 2,
+    "time": 1798286375660,
+    "cmd": {
+      "body": "订单 936279-020-stream",
+      "businessId": "936279-020-stream",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-020-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 44,
+    "term": 2,
+    "time": 1798286375692,
+    "cmd": {
+      "body": "订单 936279-021-stream",
+      "businessId": "936279-021-stream",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-021-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 45,
+    "term": 2,
+    "time": 1798286375725,
+    "cmd": {
+      "body": "订单 936279-022-stream",
+      "businessId": "936279-022-stream",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-022-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 46,
+    "term": 2,
+    "time": 1798286375754,
+    "cmd": {
+      "body": "订单 936279-023-stream",
+      "businessId": "936279-023-stream",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-023-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 47,
+    "term": 2,
+    "time": 1798286375791,
+    "cmd": {
+      "body": "订单 936279-024-stream",
+      "businessId": "936279-024-stream",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-024-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 48,
+    "term": 2,
+    "time": 1798286375822,
+    "cmd": {
+      "body": "订单 936279-025-stream",
+      "businessId": "936279-025-stream",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-025-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 49,
+    "term": 2,
+    "time": 1798286375853,
+    "cmd": {
+      "body": "订单 936279-026-stream",
+      "businessId": "936279-026-stream",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-026-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 50,
+    "term": 2,
+    "time": 1798286375883,
+    "cmd": {
+      "body": "订单 936279-027-stream",
+      "businessId": "936279-027-stream",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-027-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 51,
+    "term": 2,
+    "time": 1798286375914,
+    "cmd": {
+      "body": "订单 936279-028-stream",
+      "businessId": "936279-028-stream",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-028-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 52,
+    "term": 2,
+    "time": 1798286375945,
+    "cmd": {
+      "body": "订单 936279-029-stream",
+      "businessId": "936279-029-stream",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-029-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 53,
+    "term": 2,
+    "time": 1798286375973,
+    "cmd": {
+      "body": "订单 936279-030-stream",
+      "businessId": "936279-030-stream",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-030-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 54,
+    "term": 2,
+    "time": 1798286375999,
+    "cmd": {
+      "body": "订单 936279-031-stream",
+      "businessId": "936279-031-stream",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-031-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 55,
+    "term": 2,
+    "time": 1798286376026,
+    "cmd": {
+      "body": "订单 936279-032-stream",
+      "businessId": "936279-032-stream",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-032-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 56,
+    "term": 2,
+    "time": 1798286376054,
+    "cmd": {
+      "body": "订单 936279-033-stream",
+      "businessId": "936279-033-stream",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-033-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 57,
+    "term": 2,
+    "time": 1798286376077,
+    "cmd": {
+      "body": "订单 936279-034-stream",
+      "businessId": "936279-034-stream",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-034-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 58,
+    "term": 2,
+    "time": 1798286376107,
+    "cmd": {
+      "body": "订单 936279-035-stream",
+      "businessId": "936279-035-stream",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-035-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 59,
+    "term": 2,
+    "time": 1798286376138,
+    "cmd": {
+      "body": "订单 936279-036-stream",
+      "businessId": "936279-036-stream",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-036-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 60,
+    "term": 2,
+    "time": 1798286376170,
+    "cmd": {
+      "body": "订单 936279-037-stream",
+      "businessId": "936279-037-stream",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-037-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 61,
+    "term": 2,
+    "time": 1798286376193,
+    "cmd": {
+      "body": "订单 936279-038-stream",
+      "businessId": "936279-038-stream",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-038-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 62,
+    "term": 2,
+    "time": 1798286376220,
+    "cmd": {
+      "body": "订单 936279-039-stream",
+      "businessId": "936279-039-stream",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-039-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 63,
+    "term": 2,
+    "time": 1798286376251,
+    "cmd": {
+      "body": "订单 936279-040-stream",
+      "businessId": "936279-040-stream",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-040-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 64,
+    "term": 2,
+    "time": 1798286376284,
+    "cmd": {
+      "body": "订单 936279-041-stream",
+      "businessId": "936279-041-stream",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-041-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 65,
+    "term": 2,
+    "time": 1798286376319,
+    "cmd": {
+      "body": "订单 936279-042-stream",
+      "businessId": "936279-042-stream",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-042-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 66,
+    "term": 2,
+    "time": 1798286376351,
+    "cmd": {
+      "body": "订单 936279-043-stream",
+      "businessId": "936279-043-stream",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-043-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 67,
+    "term": 2,
+    "time": 1798286376379,
+    "cmd": {
+      "body": "订单 936279-044-stream",
+      "businessId": "936279-044-stream",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-044-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 68,
+    "term": 2,
+    "time": 1798286376404,
+    "cmd": {
+      "body": "订单 936279-045-stream",
+      "businessId": "936279-045-stream",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-045-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 69,
+    "term": 2,
+    "time": 1798286376433,
+    "cmd": {
+      "body": "订单 936279-046-stream",
+      "businessId": "936279-046-stream",
+      "delayMs": 0,
+      "key": "customer-2",
+      "op": "send",
+      "requestId": "pub-936279-046-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 70,
+    "term": 2,
+    "time": 1798286376460,
+    "cmd": {
+      "body": "订单 936279-047-stream",
+      "businessId": "936279-047-stream",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-047-stream",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 71,
+    "term": 2,
+    "time": 1798286376730,
+    "cmd": {
+      "body": "订单 936279-048-hold",
+      "businessId": "936279-048-hold",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-048-hold",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 72,
+    "term": 3,
+    "time": 1798286377647,
+    "cmd": {
+      "op": "noop"
+    }
+  },
+  {
+    "index": 73,
+    "term": 3,
+    "time": 1798286377698,
+    "cmd": {
+      "body": "订单 936279-048-hold",
+      "businessId": "936279-048-hold",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-048-hold",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 74,
+    "term": 4,
+    "time": 1798286378839,
+    "cmd": {
+      "op": "noop"
+    }
+  },
+  {
+    "index": 75,
+    "term": 4,
+    "time": 1798286378875,
+    "cmd": {
+      "body": "订单 936279-050-majority",
+      "businessId": "936279-050-majority",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-050-majority",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 76,
+    "term": 4,
+    "time": 1798286378881,
+    "cmd": {
+      "body": "订单 936279-051-majority",
+      "businessId": "936279-051-majority",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-051-majority",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 77,
+    "term": 4,
+    "time": 1798286378887,
+    "cmd": {
+      "body": "订单 936279-052-majority",
+      "businessId": "936279-052-majority",
+      "delayMs": 0,
+      "key": "customer-3",
+      "op": "send",
+      "requestId": "pub-936279-052-majority",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 78,
+    "term": 4,
+    "time": 1798286378894,
+    "cmd": {
+      "body": "订单 936279-053-majority",
+      "businessId": "936279-053-majority",
+      "delayMs": 0,
+      "key": "customer-4",
+      "op": "send",
+      "requestId": "pub-936279-053-majority",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 79,
+    "term": 4,
+    "time": 1798286378902,
+    "cmd": {
+      "body": "订单 936279-054-majority",
+      "businessId": "936279-054-majority",
+      "delayMs": 0,
+      "key": "customer-1",
+      "op": "send",
+      "requestId": "pub-936279-054-majority",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 80,
+    "term": 4,
+    "time": 1798286379118,
+    "cmd": {
+      "body": "订单 936279-055-uncertain",
+      "businessId": "936279-055-uncertain",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-055-uncertain",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 81,
+    "term": 5,
+    "time": 1798286381070,
+    "cmd": {
+      "op": "noop"
+    }
+  },
+  {
+    "index": 82,
+    "term": 5,
+    "time": 1798286381098,
+    "cmd": {
+      "body": "订单 936279-055-uncertain",
+      "businessId": "936279-055-uncertain",
+      "delayMs": 0,
+      "key": "customer-0",
+      "op": "send",
+      "requestId": "pub-936279-055-uncertain",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 83,
+    "term": 5,
+    "time": 1798286381157,
+    "cmd": {
+      "op": "create",
+      "partitions": 1,
+      "requestId": "384773c3cb8599bc247b2f2f",
+      "topic": "receipts"
+    }
+  },
+  {
+    "index": 84,
+    "term": 5,
+    "time": 1798286381161,
+    "cmd": {
+      "body": "开票完成",
+      "businessId": "bill-1",
+      "delayMs": 0,
+      "key": "k",
+      "op": "send",
+      "requestId": "cff3b01c4c97fd5d35394331",
+      "topic": "receipts"
+    }
+  },
+  {
+    "index": 85,
+    "term": 5,
+    "time": 1798286381167,
+    "cmd": {
+      "group": "bills",
+      "limit": 1,
+      "member": "counter",
+      "op": "poll",
+      "requestId": "3ab460619840a2ee62d682b3",
+      "topic": "receipts"
+    }
+  },
+  {
+    "index": 86,
+    "term": 5,
+    "time": 1798286381176,
+    "cmd": {
+      "op": "create",
+      "partitions": 1,
+      "requestId": "50e4149478044a1eac31ad93",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 87,
+    "term": 5,
+    "time": 1798286381180,
+    "cmd": {
+      "body": "到期再投",
+      "businessId": "delayed",
+      "delayMs": 4000,
+      "key": "k",
+      "op": "send",
+      "requestId": "f623217644d8ae44e9d89056",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 88,
+    "term": 5,
+    "time": 1798286381186,
+    "cmd": {
+      "body": "等待人工处理",
+      "businessId": "bad",
+      "delayMs": 0,
+      "key": "k",
+      "op": "send",
+      "requestId": "2e48f8e7e3b0e47e3021e97d",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 89,
+    "term": 5,
+    "time": 1798286381192,
+    "cmd": {
+      "group": "ops",
+      "limit": 4,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "b802686cdcfd223b7e83c322",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 90,
+    "term": 5,
+    "time": 1798286381197,
+    "cmd": {
+      "delivery": "d89-0",
+      "group": "ops",
+      "member": "desk",
+      "op": "nack",
+      "requestId": "53ac0e9b4fa58cd76b1b9a3a",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 91,
+    "term": 6,
+    "time": 1798286382401,
+    "cmd": {
+      "op": "noop"
+    }
+  },
+  {
+    "index": 92,
+    "term": 6,
+    "time": 1798286382479,
+    "cmd": {
+      "group": "ops",
+      "limit": 4,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "9081e87a83e8a0c6cd9ed4ef",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 93,
+    "term": 6,
+    "time": 1798286382486,
+    "cmd": {
+      "delivery": "d92-0",
+      "group": "ops",
+      "member": "desk",
+      "op": "nack",
+      "requestId": "5a346719039ac6990c690019",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 94,
+    "term": 6,
+    "time": 1798286383528,
+    "cmd": {
+      "group": "ops",
+      "limit": 4,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "763e8adf1f3408826ed2abf6",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 95,
+    "term": 6,
+    "time": 1798286383532,
+    "cmd": {
+      "delivery": "d94-0",
+      "group": "ops",
+      "member": "desk",
+      "op": "nack",
+      "requestId": "16f08c357c7ea834a2ed6744",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 96,
+    "term": 7,
+    "time": 1798286384684,
+    "cmd": {
+      "op": "noop"
+    }
+  },
+  {
+    "index": 97,
+    "term": 7,
+    "time": 1798286385204,
+    "cmd": {
+      "group": "ops",
+      "limit": 4,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "c6d6d251ea396afb4f8e3192",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 98,
+    "term": 7,
+    "time": 1798286385225,
+    "cmd": {
+      "delivery": "d97-0",
+      "group": "ops",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "b1234cfbb49dd83dbe931b65",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 99,
+    "term": 7,
+    "time": 1798286385237,
+    "cmd": {
+      "group": "ops",
+      "messageId": "m88",
+      "op": "redrive",
+      "requestId": "33e03d195c58794836686e39",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 100,
+    "term": 7,
+    "time": 1798286385242,
+    "cmd": {
+      "group": "ops",
+      "limit": 2,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "3d0ed35b057b93f2256afb0d",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 101,
+    "term": 7,
+    "time": 1798286385248,
+    "cmd": {
+      "delivery": "d100-0",
+      "group": "ops",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "c47632f1f95d88e35b915046",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 102,
+    "term": 7,
+    "time": 1798286385254,
+    "cmd": {
+      "group": "review",
+      "limit": 8,
+      "member": "other",
+      "op": "poll",
+      "requestId": "b875598d05341b729bad3693",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 103,
+    "term": 7,
+    "time": 1798286385259,
+    "cmd": {
+      "delivery": "d102-0",
+      "group": "review",
+      "member": "other",
+      "op": "ack",
+      "requestId": "7374c1a6768b7e6a59c786fe",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 104,
+    "term": 7,
+    "time": 1798286385265,
+    "cmd": {
+      "delivery": "d102-1",
+      "group": "review",
+      "member": "other",
+      "op": "ack",
+      "requestId": "2ab3b642f2bb11bf62071bc0",
+      "topic": "clock"
+    }
+  },
+  {
+    "index": 105,
+    "term": 7,
+    "time": 1798286386529,
+    "cmd": {
+      "op": "tick"
+    }
+  },
+  {
+    "index": 106,
+    "term": 7,
+    "time": 1798286393188,
+    "cmd": {
+      "op": "tick"
+    }
+  },
+  {
+    "index": 107,
+    "term": 7,
+    "time": 1798286393732,
+    "cmd": {
+      "group": "bills",
+      "limit": 1,
+      "member": "counter",
+      "op": "poll",
+      "requestId": "2329af055cbbf18e7528fbd3",
+      "topic": "receipts"
+    }
+  },
+  {
+    "index": 108,
+    "term": 7,
+    "time": 1798286393751,
+    "cmd": {
+      "delivery": "d85-0",
+      "group": "bills",
+      "member": "counter",
+      "op": "ack",
+      "requestId": "c44dcc06ddf9714d028bb20c",
+      "topic": "receipts"
+    }
+  },
+  {
+    "index": 109,
+    "term": 7,
+    "time": 1798286393762,
+    "cmd": {
+      "delivery": "d107-0",
+      "group": "bills",
+      "member": "counter",
+      "op": "ack",
+      "requestId": "drop-after-ack",
+      "topic": "receipts"
+    }
+  },
+  {
+    "index": 110,
+    "term": 7,
+    "time": 1798286393863,
+    "cmd": {
+      "delivery": "d107-0",
+      "group": "bills",
+      "member": "counter",
+      "op": "ack",
+      "requestId": "drop-after-ack",
+      "topic": "receipts"
+    }
+  },
+  {
+    "index": 111,
+    "term": 7,
+    "time": 1798286393872,
+    "cmd": {
+      "delivery": "d107-0",
+      "group": "bills",
+      "member": "counter",
+      "op": "ack",
+      "requestId": "e5aeae0b8e9084735069b7de",
+      "topic": "receipts"
+    }
+  },
+  {
+    "index": 112,
+    "term": 7,
+    "time": 1798286393878,
+    "cmd": {
+      "group": "bills",
+      "limit": 1,
+      "member": "counter",
+      "op": "poll",
+      "requestId": "c6744229b77a9892c42ee2db",
+      "topic": "receipts"
+    }
+  },
+  {
+    "index": 113,
+    "term": 7,
+    "time": 1798286393884,
+    "cmd": {
+      "op": "create",
+      "partitions": 4,
+      "requestId": "01bd67fdd1a73aed706a1452",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 114,
+    "term": 7,
+    "time": 1798286393890,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T0",
+      "delayMs": 0,
+      "key": "key0",
+      "op": "send",
+      "requestId": "38b2ce58d7017b711c7d4333",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 115,
+    "term": 7,
+    "time": 1798286393896,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T1",
+      "delayMs": 0,
+      "key": "key1",
+      "op": "send",
+      "requestId": "d31585f8640780940c859f96",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 116,
+    "term": 7,
+    "time": 1798286393901,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T2",
+      "delayMs": 0,
+      "key": "key2",
+      "op": "send",
+      "requestId": "ad044aa4e03e3772c9e9554d",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 117,
+    "term": 7,
+    "time": 1798286393906,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T3",
+      "delayMs": 0,
+      "key": "key3",
+      "op": "send",
+      "requestId": "caf9b2c4f6b4d025c8247ac7",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 118,
+    "term": 7,
+    "time": 1798286393911,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T4",
+      "delayMs": 0,
+      "key": "key4",
+      "op": "send",
+      "requestId": "ebe6be7ec7752c3e01f4b1b6",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 119,
+    "term": 7,
+    "time": 1798286393916,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T5",
+      "delayMs": 0,
+      "key": "key5",
+      "op": "send",
+      "requestId": "1dd716468259916bd756f6d2",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 120,
+    "term": 7,
+    "time": 1798286393921,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T6",
+      "delayMs": 0,
+      "key": "key6",
+      "op": "send",
+      "requestId": "0e5b4ed03eeb26c26e097ff2",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 121,
+    "term": 7,
+    "time": 1798286393926,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T7",
+      "delayMs": 0,
+      "key": "key7",
+      "op": "send",
+      "requestId": "046ef1669db29f6c520dd66d",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 122,
+    "term": 7,
+    "time": 1798286393933,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T8",
+      "delayMs": 0,
+      "key": "key8",
+      "op": "send",
+      "requestId": "2b4ce6edb03dca392c9e3b2f",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 123,
+    "term": 7,
+    "time": 1798286393937,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T9",
+      "delayMs": 0,
+      "key": "key9",
+      "op": "send",
+      "requestId": "27b5634308be5647c060354d",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 124,
+    "term": 7,
+    "time": 1798286393942,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T10",
+      "delayMs": 0,
+      "key": "key10",
+      "op": "send",
+      "requestId": "45a1be8fda767163ac4b08d2",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 125,
+    "term": 7,
+    "time": 1798286393947,
+    "cmd": {
+      "body": "分区任务",
+      "businessId": "T11",
+      "delayMs": 0,
+      "key": "key11",
+      "op": "send",
+      "requestId": "39bc10a35881930693120f20",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 126,
+    "term": 7,
+    "time": 1798286393951,
+    "cmd": {
+      "group": "team",
+      "member": "b",
+      "op": "join",
+      "requestId": "b499eb1efc8cc621fb17be53",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 127,
+    "term": 7,
+    "time": 1798286393956,
+    "cmd": {
+      "group": "team",
+      "member": "a",
+      "op": "join",
+      "requestId": "2e416eec8fd34a873ea2b351",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 128,
+    "term": 7,
+    "time": 1798286393960,
+    "cmd": {
+      "group": "team",
+      "limit": 16,
+      "member": "a",
+      "op": "poll",
+      "requestId": "95054d44f09add05373a09dc",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 129,
+    "term": 7,
+    "time": 1798286393965,
+    "cmd": {
+      "group": "team",
+      "limit": 16,
+      "member": "b",
+      "op": "poll",
+      "requestId": "6478e650f86899872dcd3486",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 130,
+    "term": 7,
+    "time": 1798286393970,
+    "cmd": {
+      "delivery": "d128-5",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "225842240edb1743e1e38392",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 131,
+    "term": 7,
+    "time": 1798286393974,
+    "cmd": {
+      "delivery": "d128-4",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "98c57752e11a1e00c7975e7f",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 132,
+    "term": 7,
+    "time": 1798286393980,
+    "cmd": {
+      "delivery": "d128-3",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "0e19fd04b6c26b80989291cd",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 133,
+    "term": 7,
+    "time": 1798286393984,
+    "cmd": {
+      "delivery": "d128-2",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "f0a7128419e0abc34ad12bf6",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 134,
+    "term": 7,
+    "time": 1798286393988,
+    "cmd": {
+      "delivery": "d128-1",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "6f936553b645b6c1f03de1f1",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 135,
+    "term": 7,
+    "time": 1798286393992,
+    "cmd": {
+      "delivery": "d128-0",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "f364f6eb138759e8eb0d3c5c",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 136,
+    "term": 7,
+    "time": 1798286393996,
+    "cmd": {
+      "group": "team",
+      "member": "b",
+      "op": "leave",
+      "requestId": "e4cbbf227cb94195ab0263b7",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 137,
+    "term": 7,
+    "time": 1798286394001,
+    "cmd": {
+      "delivery": "d129-0",
+      "group": "team",
+      "member": "b",
+      "op": "ack",
+      "requestId": "5bb3e7709de0a08c75defff7",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 138,
+    "term": 7,
+    "time": 1798286394557,
+    "cmd": {
+      "group": "team",
+      "limit": 16,
+      "member": "a",
+      "op": "poll",
+      "requestId": "5e24b2aa539aace89327b485",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 139,
+    "term": 7,
+    "time": 1798286394574,
+    "cmd": {
+      "delivery": "d138-0",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "10be2b402912be9ad1fd3c5c",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 140,
+    "term": 7,
+    "time": 1798286394580,
+    "cmd": {
+      "delivery": "d138-1",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "6dadf027dbcf13fc52359b79",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 141,
+    "term": 7,
+    "time": 1798286394585,
+    "cmd": {
+      "delivery": "d138-2",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "1c1ff8b58661541823654c32",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 142,
+    "term": 7,
+    "time": 1798286394590,
+    "cmd": {
+      "delivery": "d138-3",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "03413ef61ffaba2220caef3b",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 143,
+    "term": 7,
+    "time": 1798286394595,
+    "cmd": {
+      "delivery": "d138-4",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "00c97f5d35687871b82f0540",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 144,
+    "term": 7,
+    "time": 1798286394600,
+    "cmd": {
+      "delivery": "d138-5",
+      "group": "team",
+      "member": "a",
+      "op": "ack",
+      "requestId": "e2703e1c8bc023c9c8a8db24",
+      "topic": "teams"
+    }
+  },
+  {
+    "index": 145,
+    "term": 7,
+    "time": 1798286394606,
+    "cmd": {
+      "group": "shipping",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "a0588a3c6bc50192da5c7185",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 146,
+    "term": 7,
+    "time": 1798286394610,
+    "cmd": {
+      "delivery": "d145-11",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "0ae75498285b858bb1233e30",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 147,
+    "term": 7,
+    "time": 1798286394615,
+    "cmd": {
+      "delivery": "d145-10",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "30c9c9ce6a03cf3d34e577e6",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 148,
+    "term": 7,
+    "time": 1798286394619,
+    "cmd": {
+      "delivery": "d145-9",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "e7bbd3d02405911175692497",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 149,
+    "term": 7,
+    "time": 1798286394624,
+    "cmd": {
+      "delivery": "d145-8",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "a2735fddc493f876a9c83f6a",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 150,
+    "term": 7,
+    "time": 1798286394629,
+    "cmd": {
+      "delivery": "d145-7",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "d40e17fa29dca0189ca9c76f",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 151,
+    "term": 7,
+    "time": 1798286394633,
+    "cmd": {
+      "delivery": "d145-6",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "73c7d90a7de751420b8e5b5c",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 152,
+    "term": 7,
+    "time": 1798286394638,
+    "cmd": {
+      "delivery": "d145-5",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "779ffd74128883f525d020cf",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 153,
+    "term": 7,
+    "time": 1798286394643,
+    "cmd": {
+      "delivery": "d145-4",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "2a64bbd842cce93aa32119e5",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 154,
+    "term": 7,
+    "time": 1798286394649,
+    "cmd": {
+      "delivery": "d145-3",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "c11fb45df3ab7d05355dafcf",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 155,
+    "term": 7,
+    "time": 1798286394654,
+    "cmd": {
+      "delivery": "d145-2",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "5ab5b75fe9924bd65265296e",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 156,
+    "term": 7,
+    "time": 1798286394661,
+    "cmd": {
+      "delivery": "d145-1",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "f41e0a6c50e932a81ea9ba3e",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 157,
+    "term": 7,
+    "time": 1798286394666,
+    "cmd": {
+      "delivery": "d145-0",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "d8d249941e16565601174c23",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 158,
+    "term": 7,
+    "time": 1798286394670,
+    "cmd": {
+      "group": "shipping",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "30671180d946e23d67d0561d",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 159,
+    "term": 7,
+    "time": 1798286394674,
+    "cmd": {
+      "delivery": "d158-11",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "8cf2411809959274c95bc00d",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 160,
+    "term": 7,
+    "time": 1798286394679,
+    "cmd": {
+      "delivery": "d158-10",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "31d784028ca580103f89a44c",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 161,
+    "term": 7,
+    "time": 1798286394684,
+    "cmd": {
+      "delivery": "d158-9",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "d28789564993d9f157ced0c7",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 162,
+    "term": 7,
+    "time": 1798286394689,
+    "cmd": {
+      "delivery": "d158-8",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "d84409c3b8116e96e91d71aa",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 163,
+    "term": 7,
+    "time": 1798286394693,
+    "cmd": {
+      "delivery": "d158-7",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "076f2e61872e5c62c1afea81",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 164,
+    "term": 7,
+    "time": 1798286394698,
+    "cmd": {
+      "delivery": "d158-6",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "61c1b7f31372f979cdae040a",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 165,
+    "term": 7,
+    "time": 1798286394703,
+    "cmd": {
+      "delivery": "d158-5",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "4eaea3b366a20e3733a55db1",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 166,
+    "term": 7,
+    "time": 1798286394707,
+    "cmd": {
+      "delivery": "d158-4",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "7dac40449a3460e088a72d9d",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 167,
+    "term": 7,
+    "time": 1798286394712,
+    "cmd": {
+      "delivery": "d158-3",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "79608ddffeedfa3e9b386734",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 168,
+    "term": 7,
+    "time": 1798286394716,
+    "cmd": {
+      "delivery": "d158-2",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "466056379f250e4c11af46ea",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 169,
+    "term": 7,
+    "time": 1798286394721,
+    "cmd": {
+      "delivery": "d158-1",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "86ff74f9ea73fe958f84dfa1",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 170,
+    "term": 7,
+    "time": 1798286394725,
+    "cmd": {
+      "delivery": "d158-0",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "f8f5abd3447b7313fac3df04",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 171,
+    "term": 7,
+    "time": 1798286394730,
+    "cmd": {
+      "group": "shipping",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "fc96f472540d0d152b1becdd",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 172,
+    "term": 7,
+    "time": 1798286394735,
+    "cmd": {
+      "delivery": "d171-11",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "b9a1c5953306f2d9087657ba",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 173,
+    "term": 7,
+    "time": 1798286394740,
+    "cmd": {
+      "delivery": "d171-10",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "49103b70b99854930003e0bb",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 174,
+    "term": 7,
+    "time": 1798286394744,
+    "cmd": {
+      "delivery": "d171-9",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "3328f3cdee32fbbf862e5508",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 175,
+    "term": 7,
+    "time": 1798286394749,
+    "cmd": {
+      "delivery": "d171-8",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "cb4cbe4b1df9f8c6a503832b",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 176,
+    "term": 7,
+    "time": 1798286394753,
+    "cmd": {
+      "delivery": "d171-7",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "4e56d79011c2c02c39dc84a4",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 177,
+    "term": 7,
+    "time": 1798286394758,
+    "cmd": {
+      "delivery": "d171-6",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "c1dc169db28dbf29e39094a2",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 178,
+    "term": 7,
+    "time": 1798286394762,
+    "cmd": {
+      "delivery": "d171-5",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "f55df0eb9a31d8a241839f6e",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 179,
+    "term": 7,
+    "time": 1798286394766,
+    "cmd": {
+      "delivery": "d171-4",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "22b75958fb5d2e0279f2f8a5",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 180,
+    "term": 7,
+    "time": 1798286394771,
+    "cmd": {
+      "delivery": "d171-3",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "ef0cda1802e109c3b096f7ce",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 181,
+    "term": 7,
+    "time": 1798286394775,
+    "cmd": {
+      "delivery": "d171-2",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "0aa6ad0100da59e5772678a4",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 182,
+    "term": 7,
+    "time": 1798286394779,
+    "cmd": {
+      "delivery": "d171-1",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "834d00fdd7defc95c9a6ece5",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 183,
+    "term": 7,
+    "time": 1798286394783,
+    "cmd": {
+      "delivery": "d171-0",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "f89b5d43defa375678219d90",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 184,
+    "term": 7,
+    "time": 1798286394787,
+    "cmd": {
+      "group": "shipping",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "4354369b84fe7a44be3c01bc",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 185,
+    "term": 7,
+    "time": 1798286394792,
+    "cmd": {
+      "delivery": "d184-2",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "59667685785ebb6d6be7f3d4",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 186,
+    "term": 7,
+    "time": 1798286394796,
+    "cmd": {
+      "delivery": "d184-1",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "86b56641b53e92a7f3164ec4",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 187,
+    "term": 7,
+    "time": 1798286394800,
+    "cmd": {
+      "delivery": "d184-0",
+      "group": "shipping",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "4d460b98b147a77307ce0665",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 188,
+    "term": 7,
+    "time": 1798286394805,
+    "cmd": {
+      "group": "shipping",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "771bed668ae12e202f56f403",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 189,
+    "term": 7,
+    "time": 1798286394809,
+    "cmd": {
+      "group": "audit",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "12ee8050e7f190a90140ec20",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 190,
+    "term": 7,
+    "time": 1798286394813,
+    "cmd": {
+      "delivery": "d189-11",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "bab6146b0d40f2e083473590",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 191,
+    "term": 7,
+    "time": 1798286394817,
+    "cmd": {
+      "delivery": "d189-10",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "9596c80165de16bee24ff44b",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 192,
+    "term": 7,
+    "time": 1798286394822,
+    "cmd": {
+      "delivery": "d189-9",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "f73a989965d773a8d1fec483",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 193,
+    "term": 7,
+    "time": 1798286394827,
+    "cmd": {
+      "delivery": "d189-8",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "adae8825f9aa7a0c23a73cbb",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 194,
+    "term": 7,
+    "time": 1798286394831,
+    "cmd": {
+      "delivery": "d189-7",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "1088bfeea7f36d34b59e1023",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 195,
+    "term": 7,
+    "time": 1798286394835,
+    "cmd": {
+      "delivery": "d189-6",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "5e49486fa8c60d379ffd5ead",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 196,
+    "term": 7,
+    "time": 1798286394839,
+    "cmd": {
+      "delivery": "d189-5",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "21179883a5c51c9c2b03c029",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 197,
+    "term": 7,
+    "time": 1798286394844,
+    "cmd": {
+      "delivery": "d189-4",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "2625ee0a6a450ca7a62d3ef3",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 198,
+    "term": 7,
+    "time": 1798286394848,
+    "cmd": {
+      "delivery": "d189-3",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "a9424d04460f250bb05fedff",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 199,
+    "term": 7,
+    "time": 1798286394852,
+    "cmd": {
+      "delivery": "d189-2",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "8ad7c26bdad2e0ff219b6316",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 200,
+    "term": 7,
+    "time": 1798286394856,
+    "cmd": {
+      "delivery": "d189-1",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "906735f7b8e7c3a4d7c3d8f6",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 201,
+    "term": 7,
+    "time": 1798286394860,
+    "cmd": {
+      "delivery": "d189-0",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "8dd09e23e49896b861a217ef",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 202,
+    "term": 7,
+    "time": 1798286394865,
+    "cmd": {
+      "group": "audit",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "5347a6060dc8a263ab958b5d",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 203,
+    "term": 7,
+    "time": 1798286394868,
+    "cmd": {
+      "delivery": "d202-11",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "5d549786a9c3ae60b8ab47f6",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 204,
+    "term": 7,
+    "time": 1798286394873,
+    "cmd": {
+      "delivery": "d202-10",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "1b52306fd74cb594f73ab4cc",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 205,
+    "term": 7,
+    "time": 1798286394877,
+    "cmd": {
+      "delivery": "d202-9",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "b40ff1ae3275b172d5f881bf",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 206,
+    "term": 7,
+    "time": 1798286394881,
+    "cmd": {
+      "delivery": "d202-8",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "e50011ef4699ace4ad0982d5",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 207,
+    "term": 7,
+    "time": 1798286394886,
+    "cmd": {
+      "delivery": "d202-7",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "5ada3f1d53f3d13fafe197ac",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 208,
+    "term": 7,
+    "time": 1798286394890,
+    "cmd": {
+      "delivery": "d202-6",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "7a453129863229a7256a6d76",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 209,
+    "term": 7,
+    "time": 1798286394894,
+    "cmd": {
+      "delivery": "d202-5",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "8d9603840a5b522adb20e539",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 210,
+    "term": 7,
+    "time": 1798286394898,
+    "cmd": {
+      "delivery": "d202-4",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "8fc3e3752c6e743b38b14dd6",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 211,
+    "term": 7,
+    "time": 1798286394902,
+    "cmd": {
+      "delivery": "d202-3",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "4f132db543210177ea232c45",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 212,
+    "term": 7,
+    "time": 1798286394907,
+    "cmd": {
+      "delivery": "d202-2",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "1a4a52ce57f26df71c6f9030",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 213,
+    "term": 7,
+    "time": 1798286394911,
+    "cmd": {
+      "delivery": "d202-1",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "59b6f89753a0053bb31b26d0",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 214,
+    "term": 7,
+    "time": 1798286394915,
+    "cmd": {
+      "delivery": "d202-0",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "bd918fa5c8e83304d0dd7bdf",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 215,
+    "term": 7,
+    "time": 1798286394919,
+    "cmd": {
+      "group": "audit",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "ce42d6598b24752b2639561a",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 216,
+    "term": 7,
+    "time": 1798286394923,
+    "cmd": {
+      "delivery": "d215-11",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "cb082026c24b090dac8ebe28",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 217,
+    "term": 7,
+    "time": 1798286394928,
+    "cmd": {
+      "delivery": "d215-10",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "fa823424f2b47ceb00b60abf",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 218,
+    "term": 7,
+    "time": 1798286394933,
+    "cmd": {
+      "delivery": "d215-9",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "280bd560bdb1f07dcfaa6492",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 219,
+    "term": 7,
+    "time": 1798286394936,
+    "cmd": {
+      "delivery": "d215-8",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "bb69590568e7edb628837266",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 220,
+    "term": 7,
+    "time": 1798286394940,
+    "cmd": {
+      "delivery": "d215-7",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "1b18dac7bd4912ae77cce0c5",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 221,
+    "term": 7,
+    "time": 1798286394944,
+    "cmd": {
+      "delivery": "d215-6",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "a02ce047a88af9a9cff710e8",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 222,
+    "term": 7,
+    "time": 1798286394948,
+    "cmd": {
+      "delivery": "d215-5",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "9b1f58585876f5eb04b46217",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 223,
+    "term": 7,
+    "time": 1798286394953,
+    "cmd": {
+      "delivery": "d215-4",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "e42913f45cde3f260fe92da0",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 224,
+    "term": 7,
+    "time": 1798286394957,
+    "cmd": {
+      "delivery": "d215-3",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "5a526270a3df88ad618e94fa",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 225,
+    "term": 7,
+    "time": 1798286394961,
+    "cmd": {
+      "delivery": "d215-2",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "9e4111e68c5448af4ee4f4fb",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 226,
+    "term": 7,
+    "time": 1798286394965,
+    "cmd": {
+      "delivery": "d215-1",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "c0539736867f20ed7e3436ab",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 227,
+    "term": 7,
+    "time": 1798286394970,
+    "cmd": {
+      "delivery": "d215-0",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "a70b38fb83065cc178ac07ad",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 228,
+    "term": 7,
+    "time": 1798286394974,
+    "cmd": {
+      "group": "audit",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "768ed95624265da1efc2548a",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 229,
+    "term": 7,
+    "time": 1798286394978,
+    "cmd": {
+      "delivery": "d228-11",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "f199d9faa072e05f3ac53d62",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 230,
+    "term": 7,
+    "time": 1798286394982,
+    "cmd": {
+      "delivery": "d228-10",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "f902e4141b7d0d53dff1ef32",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 231,
+    "term": 7,
+    "time": 1798286394986,
+    "cmd": {
+      "delivery": "d228-9",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "662b63d1bd955e93a508491e",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 232,
+    "term": 7,
+    "time": 1798286394990,
+    "cmd": {
+      "delivery": "d228-8",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "ab62387827f05f11e919720d",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 233,
+    "term": 7,
+    "time": 1798286394996,
+    "cmd": {
+      "delivery": "d228-7",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "81c1e0c5a3dc9be0f0067bb7",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 234,
+    "term": 7,
+    "time": 1798286395001,
+    "cmd": {
+      "delivery": "d228-6",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "df15c0c6ced226bb48b17545",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 235,
+    "term": 7,
+    "time": 1798286395006,
+    "cmd": {
+      "delivery": "d228-5",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "28db0953134e98e339e4e949",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 236,
+    "term": 7,
+    "time": 1798286395011,
+    "cmd": {
+      "delivery": "d228-4",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "bb2b96925e5af3f5019e656b",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 237,
+    "term": 7,
+    "time": 1798286395015,
+    "cmd": {
+      "delivery": "d228-3",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "2764199f9f83c7544735574d",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 238,
+    "term": 7,
+    "time": 1798286395020,
+    "cmd": {
+      "delivery": "d228-2",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "cdd3321c2fbd450dd8bb7784",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 239,
+    "term": 7,
+    "time": 1798286395025,
+    "cmd": {
+      "delivery": "d228-1",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "097d0f45675eaa4706006747",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 240,
+    "term": 7,
+    "time": 1798286395030,
+    "cmd": {
+      "delivery": "d228-0",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "81a527a42e9cfdc22928f257",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 241,
+    "term": 7,
+    "time": 1798286395034,
+    "cmd": {
+      "group": "audit",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "224517db9d6ea6599b21778a",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 242,
+    "term": 7,
+    "time": 1798286395039,
+    "cmd": {
+      "delivery": "d241-5",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "c62a0560b13d9dd7a5fa9d29",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 243,
+    "term": 7,
+    "time": 1798286395043,
+    "cmd": {
+      "delivery": "d241-4",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "fdd2fe33101869e95be4acf2",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 244,
+    "term": 7,
+    "time": 1798286395047,
+    "cmd": {
+      "delivery": "d241-3",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "cb658456313b1ca6b74732dd",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 245,
+    "term": 7,
+    "time": 1798286395052,
+    "cmd": {
+      "delivery": "d241-2",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "9e041fee58e11dd54253ce45",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 246,
+    "term": 7,
+    "time": 1798286395056,
+    "cmd": {
+      "delivery": "d241-1",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "4f921eafba4d76d635d23530",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 247,
+    "term": 7,
+    "time": 1798286395059,
+    "cmd": {
+      "delivery": "d241-0",
+      "group": "audit",
+      "member": "desk",
+      "op": "ack",
+      "requestId": "e2319abb6d39fe9aede51e32",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 248,
+    "term": 7,
+    "time": 1798286395064,
+    "cmd": {
+      "group": "audit",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "04668cfc23398088b1ed0dda",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 249,
+    "term": 8,
+    "time": 1798286396239,
+    "cmd": {
+      "op": "noop"
+    }
+  },
+  {
+    "index": 250,
+    "term": 8,
+    "time": 1798286396260,
+    "cmd": {
+      "group": "shipping",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "a7ef3a15e342e6cab547e08b",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 251,
+    "term": 8,
+    "time": 1798286396265,
+    "cmd": {
+      "group": "audit",
+      "limit": 12,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "e5934f21331207bee181d89b",
+      "topic": "stream"
+    }
+  },
+  {
+    "index": 252,
+    "term": 8,
+    "time": 1798286396272,
+    "cmd": {
+      "group": "ops",
+      "limit": 1,
+      "member": "desk",
+      "op": "poll",
+      "requestId": "34babe8f5075e4dee1a54746",
+      "topic": "clock"
+    }
+  }
+]

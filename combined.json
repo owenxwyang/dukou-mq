@@ -1,0 +1,59 @@
+{
+  "runs": [
+    "bench-485bfe0d",
+    "bench-5ee484b5",
+    "bench-7f867d91"
+  ],
+  "verification": "verify-4ef17913",
+  "profiles": [
+    {
+      "samples": 960,
+      "successful": 960,
+      "failures": 0,
+      "timeouts": 0,
+      "batch": 1,
+      "seconds": 11.624615,
+      "throughput": 82.58,
+      "commitMs": {
+        "p50": 3.999,
+        "p95": 4.483,
+        "p99": 5.366
+      },
+      "endToEndMs": {
+        "p50": 50.637,
+        "p95": 65.715,
+        "p99": 69.906
+      },
+      "ackMs": {
+        "p50": 54.429,
+        "p95": 69.855,
+        "p99": 74.075
+      }
+    },
+    {
+      "samples": 960,
+      "successful": 960,
+      "failures": 0,
+      "timeouts": 0,
+      "batch": 8,
+      "seconds": 8.257345,
+      "throughput": 116.26,
+      "commitMs": {
+        "p50": 4.015,
+        "p95": 4.494,
+        "p99": 5.421
+      },
+      "endToEndMs": {
+        "p50": 22.701,
+        "p95": 37.082,
+        "p99": 43.91
+      },
+      "ackMs": {
+        "p50": 40.142,
+        "p95": 44.522,
+        "p99": 50.081
+      }
+    }
+  ],
+  "jarSHA256": "9840d38ae1cec8e2aab5c148253f9c17b8627910431b1245f7a1c6ace2e61586"
+}

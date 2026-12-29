@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b7262">
+  <title>渡口 MQ · 本地管理台</title>
+  <link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"><script src="/ui.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="frame top">
+      <a class="brand" href="#overview"><img src="/icon.svg" alt="" width="35" height="35">渡口 <b>MQ</b></a>
+      <nav>
+        <a href="#overview" data-route="overview"><i data-i="grid"></i>集群概览</a>
+        <a href="#work" data-route="work"><i data-i="send"></i>消息工作台</a>
+        <a href="#events" data-route="events"><i data-i="list"></i>事件记录</a>
+      </nav>
+      <div class="tools">
+        <span id="network" class="network"><i class="dot"></i>连接中</span>
+        <a class="guide-link" href="/guide.html"><i data-i="book"></i>演示指引</a>
+      </div>
+    </div>
+  </header>
+  <main class="frame">
+    <div class="page-title">
+      <h1 id="pageTitle">集群概览</h1>
+      <div class="page-actions">
+        <span id="updated" class="time">正在连接本地节点</span>
+        <button id="reload" class="icon" aria-label="刷新状态" title="立即刷新"><i data-i="refresh"></i></button>
+        <button id="create" class="primary"><i data-i="plus"></i>创建主题</button>
+      </div>
+    </div>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div id="alert" class="notice warn" role="alert" hidden></div>
+
+    <section id="overview" class="page">
+      <div class="topology" id="topology"><p>正在获取节点状态…</p></div>
+      <div class="stats card" id="stats"></div>
+      <div class="split">
+        <div class="stack">
+          <section class="card">
+            <div class="card-head"><h2>主题与分区 <small class="count" id="topicCount">–</small></h2>
+              <a class="link" href="#work">发送消息 <i data-i="arrow"></i></a></div>
+            <div id="topicTable"></div>
+          </section>
+          <section class="card">
+            <div class="card-head"><h2>消费组 <small class="count" id="groupCount">–</small></h2>
+              <span class="hint">展开查看分区位点</span></div>
+            <div id="groupTable"></div>
+          </section>
+        </div>
+        <section class="card" id="recentCard">
+          <div class="card-head"><h2>近期事件</h2><a class="link" href="#events">全部记录 <i data-i="arrow"></i></a></div>
+          <div id="recent" class="timeline"></div>
+        </section>
+      </div>
+      <details class="card diagnostics">
+        <summary>节点详情与存储<span class="hint">本地观测可能陈旧</span></summary>
+        <div id="nodeDetails"></div>
+      </details>
+    </section>
+
+    <section id="work" class="page" hidden>
+      <div class="card context">
+        <label>当前主题 <select id="topic" aria-label="当前主题"></select></label>
+        <div id="contextInfo" class="hint"></div>
+        <button class="ghost" id="exampleTopic"><i data-i="plus"></i>创建 orders 示例主题</button>
+      </div>
+      <div class="work-grid">
+        <section class="card panel">
+          <div class="card-head"><h2><span class="step">01</span>发送消息</h2>
+            <button class="text" id="fill"><i data-i="spark"></i>填入示例</button></div>
+          <form id="producer" class="panel-body">
+            <div class="pair">
+              <label>业务 ID<input id="biz" required maxlength="128" placeholder="ORDER-001"></label>
+              <label>分区键<input id="key" required maxlength="128" placeholder="shop-7"></label>
+            </div>
+            <label><span class="label-row">消息正文 <span class="hint" id="byteCount"></span></span>
+              <textarea id="body" rows="5" maxlength="4096" required placeholder="输入要发送的消息"></textarea></label>
+            <label>投递时间
+              <select id="delay"><option value="0">立即投递</option><option value="3000">延迟 3 秒</option>
+                <option value="10000">延迟 10 秒</option><option value="30000">延迟 30 秒</option></select>
+            </label>
+            <button class="primary large" type="submit" id="publish"><i data-i="send"></i>发送到主题</button>
+            <div id="sentResult" class="hint result" aria-live="polite">多数派提交后显示消息号和分区位置。</div>
+          </form>
+        </section>
+        <section class="card panel">
+          <div class="card-head"><h2><span class="step">02</span>消费与确认</h2>
+            <button class="text" id="leave"><i data-i="exit"></i>退出组</button></div>
+          <div class="panel-body">
+            <div class="pair">
+              <label>消费组 <input id="group" list="groupOptions" value="shipping" maxlength="48" required></label>
+              <datalist id="groupOptions"></datalist>
+              <label>成员 <input id="member" value="desk" maxlength="48" required></label>
+            </div>
+            <div class="group-quick" id="quickGroups"></div>
+            <div class="flex"><button id="poll" class="primary grow"><i data-i="download"></i>拉取一条</button>
+              <button id="join" class="ghost">加入 / 续租</button></div>
+            <div id="delivery" class="envelope"></div>
+            <div id="ackButtons" class="flex" hidden>
+              <button id="ack" class="primary grow"><i data-i="check"></i>确认成功</button>
+              <button id="nack" class="ghost danger grow"><i data-i="repeat"></i>标记失败</button>
+            </div>
+            <p id="consumerHint" class="hint result" aria-live="polite">拉取会自动加入当前组，组间进度独立。</p>
+          </div>
+        </section>
+      </div>
+      <section class="card work-detail">
+        <div class="card-head"><h2>组内进度</h2><span class="hint" id="activeGroup"></span></div>
+        <div id="workStats"></div>
+        <div id="deadList"></div>
+      </section>
+      <section class="card work-detail">
+        <div class="card-head"><h2>消息记录</h2><button id="loadRecords" class="text">查看已提交消息 <i data-i="arrow"></i></button></div>
+        <div id="records" hidden></div>
+      </section>
+    </section>
+
+    <section id="events" class="page" hidden>
+      <div class="card">
+        <div class="card-head"><h2>已提交事件 <small class="count" id="eventCount">–</small></h2>
+          <div class="filters"><select id="eventTopic" aria-label="按主题筛选"><option value="">全部主题</option></select>
+            <select id="eventKind" aria-label="按类型筛选"><option value="">全部类型</option></select></div>
+        </div>
+        <div id="eventList"></div>
+      </div>
+      <p class="hint footnote">保留最近 60 个业务事件。同一条提交可以产生多项事件，空操作也可能只推进位置。</p>
+    </section>
+    <footer><span>渡口 MQ <span class="mono">1.0</span> · 本机三进程</span><span id="readMode">等待多数派确认</span></footer>
+  </main>
+
+  <dialog id="newTopic">
+    <form id="topicForm" class="dialog-body">
+      <div class="flex between"><h2>创建主题</h2><button type="button" class="icon" data-close aria-label="关闭"><i data-i="close"></i></button></div>
+      <label>主题名<input id="newName" required maxlength="48" pattern="[A-Za-z0-9][A-Za-z0-9_.\-]{0,47}" placeholder="orders" value="orders" autofocus></label>
+      <label>分区数量<input id="parts" type="number" min="1" max="16" step="1" value="3" required></label>
+      <p class="hint">主题名以字母或数字开头，可含点、横线或下划线。分区数创建后固定，相同业务键始终落到同一分区。</p>
+      <p class="dialog-error" role="alert" hidden></p>
+      <div class="flex end"><button class="ghost" type="button" data-close>取消</button><button class="primary" type="submit" id="confirmTopic">确认创建</button></div>
+    </form>
+  </dialog>
+  <dialog id="redriveModal">
+    <div class="dialog-body"><h2>重投死信</h2><p id="redriveText"></p><p class="dialog-error" role="alert" hidden></p>
+      <div class="flex end"><button class="ghost" data-close>取消</button><button id="redrive" class="primary">确认重投</button></div>
+    </div>
+  </dialog>
+</body>
+</html>

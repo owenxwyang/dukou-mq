@@ -1,0 +1,224 @@
+{
+  "seed": 20261227,
+  "kind": "verify",
+  "started": "2026-12-26T11:59:32.979+00:00",
+  "passed": true,
+  "os": "Darwin 26.6.2",
+  "arch": "arm64",
+  "python": "3.9.6",
+  "jarSHA256": "9840d38ae1cec8e2aab5c148253f9c17b8627910431b1245f7a1c6ace2e61586",
+  "cases": [
+    {
+      "case": "拒绝路径穿越、覆盖同名实例、清理运行中实例及复用被锁住的目录",
+      "passed": true
+    },
+    {
+      "case": "格式、未知字段、容量、Origin、Host、集群身份与内部接口限制",
+      "passed": true,
+      "rejected": 10
+    },
+    {
+      "case": "生产已提交后丢回复 · 自动重试只产生一个消息号，改内容则拒绝",
+      "passed": true,
+      "message": "m3",
+      "first": 3,
+      "retry": 4
+    },
+    {
+      "case": "落后副本自动追赶",
+      "passed": true,
+      "node": 2,
+      "lag": 14,
+      "catchupMs": 122.98
+    },
+    {
+      "case": "切主前第一组已确认，第二组尚未开始",
+      "passed": true,
+      "confirmed": 15
+    },
+    {
+      "case": "连续发送中主节点崩溃，SDK 自动寻找新主继续发送",
+      "passed": true,
+      "old": 1,
+      "leader": 3,
+      "term": 2,
+      "messages": 32,
+      "failoverMs": 935.99
+    },
+    {
+      "case": "强杀节点从盘恢复并补齐日志",
+      "passed": true,
+      "recoveryMs": 233.66
+    },
+    {
+      "case": "刚提交未回复时强杀 · 新主重试命中原请求",
+      "passed": true,
+      "message": "m71",
+      "old": 3,
+      "leader": 1,
+      "failoverMs": 915.55,
+      "original": 71,
+      "retry": 73
+    },
+    {
+      "case": "旧主隔离拒绝读写 · 多数派切主继续写 · 旧主重连回退冲突",
+      "passed": true,
+      "old": 1,
+      "new": 2,
+      "read": "NO_QUORUM",
+      "write": "NO_QUORUM",
+      "failoverMs": 928.92,
+      "catchupMs": 138.28,
+      "rejectedBusinessId": "936279-049-minority"
+    },
+    {
+      "case": "失去两节点 · 写拒绝及超时 · 恢复后用原请求消解未知结果",
+      "passed": true,
+      "rejected": "NO_QUORUM",
+      "recoveryMs": 990.48,
+      "message": "m80",
+      "duplicate": true
+    },
+    {
+      "case": "全部停机换动态端口 · 从盘选主并收敛",
+      "passed": true,
+      "recoveryMs": 1148.28,
+      "ports": [
+        56665,
+        56666,
+        56667
+      ]
+    },
+    {
+      "case": "两次全停后延迟、退避、三次死信及原组手动重投",
+      "passed": true,
+      "attempts": 3,
+      "source": "m88",
+      "copy": "m99",
+      "windowMs": 1727.96
+    },
+    {
+      "case": "业务成功但 ACK 丢失，跨重启再次投递 · 回执唯一 · 拒绝迟到 ACK · ACK 回复丢失幂等",
+      "passed": true,
+      "first": "d85-0",
+      "second": "d107-0",
+      "effectFiles": 1
+    },
+    {
+      "case": "两成员分区互斥 · 退出重分配 · 旧代投递被拒绝",
+      "passed": true,
+      "assigned": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "received": [
+        6,
+        6
+      ],
+      "generation": 3
+    },
+    {
+      "case": "两组乱序 ACK 后逐 ID 核对，未跳过任何消息",
+      "passed": true,
+      "messages": 54
+    },
+    {
+      "case": "已确认位点和去重状态跨全停保存",
+      "passed": true,
+      "elections": {
+        "1": 1,
+        "2": 3,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "8": 1
+      }
+    },
+    {
+      "case": "独立读盘 · 三份 WAL、确认成功的消息和两组消费效果逐 ID 对账",
+      "passed": true,
+      "count": 54,
+      "nodes": [
+        {
+          "term": 8,
+          "vote": 1,
+          "commit": 252,
+          "last": 252,
+          "walBytes": 42531,
+          "walSHA256": "1da193fffadd13a1fdde3146732f9a37cdfa7abb5760ce64f96d911027fa2d9c",
+          "prefixHash": "y3w+FsAypFDW/39l7+ru8t0PVlfm05bOYvU5ThJ7I9M="
+        },
+        {
+          "term": 8,
+          "vote": 1,
+          "commit": 252,
+          "last": 252,
+          "walBytes": 42531,
+          "walSHA256": "1da193fffadd13a1fdde3146732f9a37cdfa7abb5760ce64f96d911027fa2d9c",
+          "prefixHash": "y3w+FsAypFDW/39l7+ru8t0PVlfm05bOYvU5ThJ7I9M="
+        },
+        {
+          "term": 8,
+          "vote": 1,
+          "commit": 252,
+          "last": 252,
+          "walBytes": 42531,
+          "walSHA256": "1da193fffadd13a1fdde3146732f9a37cdfa7abb5760ce64f96d911027fa2d9c",
+          "prefixHash": "y3w+FsAypFDW/39l7+ru8t0PVlfm05bOYvU5ThJ7I9M="
+        }
+      ]
+    },
+    {
+      "case": "索引损坏 · 从 WAL 重建后逐字节匹配",
+      "passed": true
+    },
+    {
+      "case": "未封口末条撕裂 · 仅隔离追加的残片",
+      "passed": true,
+      "bytes": 45,
+      "recovery": "隔离未完成尾记录 45 字节"
+    },
+    {
+      "case": "中间负载翻转 · 拒绝启动且故障文件保持原样",
+      "passed": true,
+      "reason": "WAL 数据校验错误 @22092"
+    },
+    {
+      "case": "已提交末条缺失 · 拒绝启动且故障文件保持原样",
+      "passed": true,
+      "reason": "WAL 已持久化前缀缺失或文件越界"
+    },
+    {
+      "case": "投票元数据损坏 · 拒绝启动且故障文件保持原样",
+      "passed": true,
+      "reason": "元数据校验或成员身份错误"
+    },
+    {
+      "case": "记录长度损坏 · 拒绝启动且故障文件保持原样",
+      "passed": true,
+      "reason": "WAL 记录头损坏 @22092"
+    },
+    {
+      "case": "所有损坏样例只修改副本",
+      "passed": true,
+      "originalSHA256": {
+        "state": "495eaef125f6d0ace6585217f10a40af6cf458129521819b8c051ebaf6c3c261",
+        "log.wal": "1da193fffadd13a1fdde3146732f9a37cdfa7abb5760ce64f96d911027fa2d9c",
+        "log.idx": "4ea15bac219a47fb4188aafe46d98f46dd9e6c1f184afcd1ff467c9b259b5d3c"
+      }
+    }
+  ],
+  "nodeSeeds": [
+    20365956,
+    20470685,
+    20575414
+  ],
+  "ended": "2026-12-26T11:59:56.925+00:00",
+  "elapsedMs": 23946.07
+}

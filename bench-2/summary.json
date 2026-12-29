@@ -1,0 +1,113 @@
+{
+  "seed": 20261226,
+  "kind": "bench",
+  "started": "2026-12-26T12:08:11.427+00:00",
+  "passed": true,
+  "os": "Darwin 26.6.2",
+  "arch": "arm64",
+  "python": "3.9.6",
+  "jarSHA256": "9840d38ae1cec8e2aab5c148253f9c17b8627910431b1245f7a1c6ace2e61586",
+  "cases": [
+    {
+      "case": "逐条时间戳复算成功，业务号与消息号唯一，处于同一任期",
+      "passed": true
+    },
+    {
+      "case": "稳态测量以外 · 强杀主节点至新主首次写入成功",
+      "passed": true,
+      "old": 2,
+      "new": 3,
+      "failoverMs": 1008.649,
+      "afterExitMs": 983.481,
+      "commit": 1891
+    },
+    {
+      "case": "旧主重新启动至三份已提交前缀一致",
+      "passed": true,
+      "recoveryMs": 242.145
+    }
+  ],
+  "payloadBytes": 256,
+  "warmupPerBatch": 48,
+  "window": 8,
+  "blockSize": 80,
+  "order": [
+    1,
+    8,
+    8,
+    1,
+    8,
+    1,
+    1,
+    8
+  ],
+  "limitSeconds": 60,
+  "measuredPerBatch": 320,
+  "producerWorkers": 1,
+  "consumerWorkers": 1,
+  "concurrentRequests": 1,
+  "partitions": 1,
+  "leader": 2,
+  "ports": [
+    61641,
+    61642,
+    61643
+  ],
+  "measureStartUtc": "2026-12-26T12:08:13.568+00:00",
+  "measureEndUtc": "2026-12-26T12:08:20.207+00:00",
+  "sdkRetries": 0,
+  "profiles": [
+    {
+      "batch": 1,
+      "samples": 320,
+      "successful": 320,
+      "timeouts": 0,
+      "failures": 0,
+      "blocks": 4,
+      "seconds": 3.872236,
+      "throughput": 82.64,
+      "commitMs": {
+        "p50": 4.005,
+        "p95": 4.418,
+        "p99": 5.039
+      },
+      "endToEndMs": {
+        "p50": 50.749,
+        "p95": 65.326,
+        "p99": 68.037
+      },
+      "ackMs": {
+        "p50": 54.756,
+        "p95": 69.504,
+        "p99": 72.761
+      }
+    },
+    {
+      "batch": 8,
+      "samples": 320,
+      "successful": 320,
+      "timeouts": 0,
+      "failures": 0,
+      "blocks": 4,
+      "seconds": 2.762265,
+      "throughput": 115.85,
+      "commitMs": {
+        "p50": 4.039,
+        "p95": 4.484,
+        "p99": 5.12
+      },
+      "endToEndMs": {
+        "p50": 22.893,
+        "p95": 37.083,
+        "p99": 38.493
+      },
+      "ackMs": {
+        "p50": 40.454,
+        "p95": 43.519,
+        "p99": 47.921
+      }
+    }
+  ],
+  "ended": "2026-12-26T12:08:21.551+00:00",
+  "elapsedMs": 10124.07
+}
